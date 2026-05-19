@@ -21,12 +21,3 @@ We used `struct` to store movie information such as:
 - Year
 - Rating
 
-Example:
-```cpp
-struct Movie
-{
-    string title;
-    string type;
-    int year;
-    float rating;
-};
